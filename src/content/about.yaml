@@ -42,6 +42,21 @@
           jaartallen in en je ziet het meteen, op basis van officiële CBS-cijfers
           vanaf 1900, guldens inbegrepen. Open source, en de cijfers worden elke
           dag automatisch bijgewerkt.
+    - name: 30 Seconds
+      url: https://thirty-seconds-clone.nickhuijgen.nl/
+      language: nl
+      description: The party game in your browser. Five words, thirty seconds
+        to describe them to your team. Pass one phone around the circle, or
+        play online with everyone on their own phone. Each online game is its
+        own Cloudflare Durable Object, talking to the phones over a WebSocket.
+        The one-phone game needs no server at all and also works offline.
+      nl:
+        description: Het partyspel in je browser. Vijf woorden, dertig seconden
+          om ze aan je team te omschrijven. Geef één telefoon de kring rond, of
+          speel online, iedereen op zijn eigen telefoon. Elk online spel is een
+          eigen Cloudflare Durable Object, dat via een WebSocket met de
+          telefoons praat. Op één telefoon is er helemaal geen server nodig en
+          werkt het spel ook zonder internet.
   nl:
     portraitAlt: Nick Huijgen lacht op een graspad over de heide, met dennen op de
       achtergrond
