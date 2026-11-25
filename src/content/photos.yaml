@@ -1616,3 +1616,43 @@
     aperture: 3.2
     shutterSpeed: 0.0015625
     iso: 100
+- id: photo-90
+  slug: yellow-mongoose-standing-tall
+  title: Yellow mongoose standing tall
+  src: images/yellow-mongoose-standing-tall.jpeg
+  alt: Yellow mongoose sitting upright and looking off to the right, with amber eyes and a pale throat, against a blurred green and golden background
+  nl:
+    title: "Rechtopstaande vosmangoest"
+    alt: "Vosmangoest die rechtop zit en naar rechts kijkt, met amberkleurige ogen en een lichte keel, tegen een onscherpe groen-gouden achtergrond"
+  date: 2026-11-08
+  location: Dierenpark Amersfoort
+  tags:
+    - animals
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon EF 70-200mm f/2.8L IS III USM + 1.4x
+    focalLength: 245
+    aperture: 4
+    shutterSpeed: 0.003125
+    iso: 8000
+- id: photo-91
+  slug: robin-among-the-leaves
+  title: Robin among the leaves
+  src: images/robin-among-the-leaves.jpeg
+  alt: European robin perched on a thin dry stem, framed by out-of-focus green leaves in the foreground and background
+  nl:
+    title: "Roodborst tussen de bladeren"
+    alt: "Roodborst die op een dunne, droge stengel zit, omlijst door onscherpe groene bladeren op de voor- en achtergrond"
+  date: 2026-11-08
+  location: Dierenpark Amersfoort
+  tags:
+    - animals
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon EF 70-200mm f/2.8L IS III USM + 1.4x
+    focalLength: 192
+    aperture: 4
+    shutterSpeed: 0.005
+    iso: 8000
