@@ -2,9 +2,8 @@
   portrait: images/nick-huijgen-portrait.jpeg
   portraitAlt: Nick Huijgen smiling on a grassy heathland path, pine trees in the background
   avatar: images/nick-huijgen-avatar.jpeg
-  homeIntro: Software engineer by day, usually found standing very still next to a
-    prairie dog enclosure. Mostly animals, sometimes things that move a great
-    deal faster.
+  homeIntro: Software engineer by day, photographer the rest of the time. Mostly
+    animals, but anything with character is fair game.
   heading: About
   body: >-
     Hi, I'm Nick. By day I'm a software engineer (I built this site too); the
@@ -60,9 +59,8 @@
   nl:
     portraitAlt: Nick Huijgen lacht op een graspad over de heide, met dennen op de
       achtergrond
-    homeIntro: Overdag software-engineer, meestal doodstil naast een
-      prairiehondenverblijf te vinden. Vooral dieren, soms dingen die een stuk
-      harder gaan.
+    homeIntro: Overdag software-engineer, de rest van de tijd fotograaf. Vooral
+      dieren, maar alles met karakter is welkom.
     heading: Over mij
     body: >-
       Hoi, ik ben Nick. Overdag ben ik software-engineer (deze site heb ik ook
