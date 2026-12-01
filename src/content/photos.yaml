@@ -1656,3 +1656,125 @@
     aperture: 4
     shutterSpeed: 0.005
     iso: 8000
+- id: photo-92
+  slug: horned-fursuiter-on-a-mossy-stump
+  title: Horned fursuiter on a mossy stump
+  src: images/horned-fursuiter-on-a-mossy-stump.jpeg
+  alt: Fursuiter in a white costume with an orange and yellow face and red-and-white striped horns, crouching in a black coat on a moss-covered tree stump in an autumn forest
+  nl:
+    title: "Gehoornde fursuiter op een bemoste stronk"
+    alt: "Fursuiter in een wit pak met een oranje-gele kop en rood-wit gestreepte hoorns, die in een zwarte jas gehurkt op een met mos begroeide boomstronk zit in een herfstbos"
+  date: 2026-10-17
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon RF 28-70mm F2.8 IS STM
+    focalLength: 65
+    aperture: 2.8
+    shutterSpeed: 0.0125
+    iso: 400
+- id: photo-93
+  slug: horned-fursuiter-in-profile
+  title: Horned fursuiter in profile
+  src: images/horned-fursuiter-in-profile.jpeg
+  alt: Fursuiter in a white costume with red-and-white striped horns and an orange-ringed eye, seen side-on in a dark green shirt with both furry paws raised, against a blurred forest
+  nl:
+    title: "Gehoornde fursuiter van opzij"
+    alt: "Fursuiter in een wit pak met rood-wit gestreepte hoorns en een oranje omrand oog, van opzij gezien in een donkergroen overhemd en met beide harige poten omhoog, tegen een onscherp bos"
+  date: 2026-10-17
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon RF 28-70mm F2.8 IS STM
+    focalLength: 70
+    aperture: 2.8
+    shutterSpeed: 0.0125
+    iso: 2000
+- id: photo-94
+  slug: horned-fursuiter-on-a-forest-path
+  title: Horned fursuiter on a forest path
+  src: images/horned-fursuiter-on-a-forest-path.jpeg
+  alt: Fursuiter in a white horned costume and dark clothes standing on a leaf-covered forest path, paws clasped in front and a yellow tail behind, framed by yellow autumn foliage
+  nl:
+    title: "Gehoornde fursuiter op een bospad"
+    alt: "Fursuiter in een wit gehoornd pak en donkere kleding die op een met bladeren bedekt bospad staat, met de poten voor zich gevouwen en een gele staart erachter, omlijst door geel herfstblad"
+  date: 2026-10-17
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon EF 70-200mm f/2.8L IS III USM
+    focalLength: 200
+    aperture: 2.8
+    shutterSpeed: 0.004
+    iso: 12800
+- id: photo-95
+  slug: snake-fursuiter-behind-a-hat
+  title: Snake fursuiter behind a hat
+  src: images/snake-fursuiter-behind-a-hat.jpeg
+  alt: Fursuiter in a green and blue snake costume and camel coat, sitting on stacked log slices and pulling a brown hat trimmed with white teeth down over the face with a black-gloved hand
+  caption: Camera shy
+  nl:
+    title: "Slangenfursuiter achter een hoed"
+    alt: "Fursuiter in een groen-blauw slangenpak en een camelkleurige jas die op gestapelde boomschijven zit en met een zwarte handschoen een bruine hoed met witte tanden over de kop trekt"
+    caption: "Cameraschuw"
+  date: 2026-11-14
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Canon EF 50mm f/1.2L USM
+    focalLength: 50
+    aperture: 2
+    shutterSpeed: 0.016666666666666666
+    iso: 200
+- id: photo-96
+  slug: snake-fursuiter-with-arms-crossed
+  title: Snake fursuiter with arms crossed
+  src: images/snake-fursuiter-with-arms-crossed.jpeg
+  alt: Close-up of a fursuiter in a green and blue snake costume with yellow throat fur, small white fangs and a brown hat trimmed with teeth, arms crossed in black gloves and a camel coat, against soft forest bokeh
+  nl:
+    title: "Slangenfursuiter met de armen over elkaar"
+    alt: "Close-up van een fursuiter in een groen-blauw slangenpak met gele keelvacht, kleine witte giftanden en een bruine hoed met tanden, die de armen over elkaar slaat in zwarte handschoenen en een camelkleurige jas, tegen zachte bokeh van het bos"
+  date: 2026-11-14
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Helios 40 85mm f/1.5
+    focalLength: 85
+    aperture: 1.5
+    shutterSpeed: 0.016666666666666666
+    iso: 160
+- id: photo-97
+  slug: snake-fursuiter-crouching-on-a-log
+  title: Snake fursuiter crouching on a log
+  src: images/snake-fursuiter-crouching-on-a-log.jpeg
+  alt: Fursuiter in a green and blue snake costume, toothed brown hat and camel coat, crouching on a log slice between stacks of sawn tree trunks, with fallen leaves covering the forest floor behind
+  nl:
+    title: "Slangenfursuiter gehurkt op een boomschijf"
+    alt: "Fursuiter in een groen-blauw slangenpak, een bruine hoed met tanden en een camelkleurige jas die tussen stapels gezaagde boomstammen op een boomschijf hurkt, met afgevallen bladeren op de bosbodem erachter"
+  date: 2026-11-14
+  location: Hoevelakense Bos
+  tags:
+    - fursuit
+  feature: false
+  exif:
+    camera: Canon EOS R6 Mark II
+    lens: Helios 40 85mm f/1.5
+    focalLength: 85
+    aperture: 1.5
+    shutterSpeed: 0.0125
+    iso: 250

@@ -54,6 +54,8 @@ export const TAG_LABELS: Record<string, Record<Locale, string>> = {
 	animals: { en: 'animals', nl: 'dieren' },
 	portrait: { en: 'portrait', nl: 'portret' },
 	motorsport: { en: 'motorsport', nl: 'motorsport' },
+	// Dutch uses the English loanword; there is no native term.
+	fursuit: { en: 'fursuit', nl: 'fursuit' },
 	featured: { en: 'featured', nl: 'uitgelicht' },
 };
 
@@ -78,31 +80,29 @@ export interface UIStrings {
 	bylineBy: string;
 	homeLead: string;
 	/**
-	 * The homepage's <title> (and, via Base.astro, its og:title). Carries a
-	 * descriptive role rather than being the bare site name: it's the
-	 * strongest on-page signal there is, and every other page already says
-	 * what it is ("Slapende tijger — Nick Huijgen").
+	 * The homepage's <title> (and, via Base.astro, its og:title). Names a
+	 * role but deliberately no subjects. It used to name them ("Animal &
+	 * Motorsport Photography"), on the grounds that the title is the
+	 * strongest on-page signal there is; that was given up on purpose when
+	 * fursuit joined as a third subject (Dec 2026). A subject list in the
+	 * title goes stale every time the mix changes, and each tag page
+	 * (`/tag/motorsport/`, `/tag/fursuit/`, …) already carries its own
+	 * subject in its own title. Most traffic is name searches and
+	 * Instagram/LinkedIn anyway. homeDescription still names the subjects,
+	 * where a stale list is cheap to fix and costs far less.
 	 *
 	 * The two locales are deliberately NOT translations of each other. The
-	 * Dutch one names the searchable role nouns (`-fotograaf`, not
-	 * `-fotografie`) and the place, because a Dutch speaker looking to book
-	 * a photographer searches exactly that, in Dutch. The English one
-	 * doesn't, because someone searching "dierenfotograaf Amersfoort" is
-	 * searching in Dutch by definition — English traffic arrives from
-	 * Instagram/LinkedIn and from English speakers in NL, for whom the
-	 * local terms buy nothing and cost clarity.
+	 * Dutch one keeps the searchable role noun (`fotograaf`, not
+	 * `fotografie`) and the area, because a Dutch speaker looking to book a
+	 * photographer searches exactly that, in Dutch. "regio Amersfoort",
+	 * not "Amersfoort": Nick lives just outside the city, not in it. The
+	 * English one doesn't name a place, because someone searching
+	 * "fotograaf Amersfoort" is searching in Dutch by definition — English
+	 * traffic arrives from Instagram/LinkedIn and from English speakers in
+	 * NL, for whom the local terms buy nothing and cost clarity.
 	 *
-	 * The subject nouns track the library, not the plan: these read
-	 * Wildlife/Portrait until the counts were checked (86% animals, 13%
-	 * motorsport, one portrait), and `wildlife` was the old name of the tag
-	 * now called `animals` — zoo and park animals aren't wildlife. That
-	 * costs some reach ("wildlife photography" is the bigger search term)
-	 * and is meant to: the traffic it won arrived expecting animals in the
-	 * wild. Motorsport earns its half despite being 13% because
-	 * `/tag/animals/` is noindexed for covering 86% (see tag-coverage.ts),
-	 * which makes motorsport the largest tag page that IS indexable.
-	 * Revisit when the mix changes — see the subject-mix row in the
-	 * Invariants table.
+	 * Revisit the description when the mix changes — see the subject-mix
+	 * row in the Invariants table.
 	 */
 	homeTitle: string;
 	homeDescription: string;
@@ -155,9 +155,9 @@ export const UI: Record<Locale, UIStrings> = {
 		opensInNewTab: ' (opens in a new tab)',
 		bylineBy: 'by',
 		homeLead: 'Photography from wherever I end up.',
-		homeTitle: 'Nick Huijgen — Animal & Motorsport Photography',
+		homeTitle: 'Nick Huijgen — Photography',
 		homeDescription:
-			'Animal and motorsport photography by Nick Huijgen, based near Amersfoort, Netherlands.',
+			'Photography by Nick Huijgen, based near Amersfoort, Netherlands: animals, motorsport and fursuits.',
 		filterNavLabel: 'Filter photos by tag',
 		filterAll: 'All',
 		photoCountOne: '{n} photo',
@@ -196,9 +196,9 @@ export const UI: Record<Locale, UIStrings> = {
 		opensInNewTab: ' (opent in een nieuw tabblad)',
 		bylineBy: 'door',
 		homeLead: "Foto's van overal waar ik terechtkom.",
-		homeTitle: 'Nick Huijgen — Dieren- en motorsportfotograaf, Amersfoort',
+		homeTitle: 'Nick Huijgen — Fotograaf, regio Amersfoort',
 		homeDescription:
-			'Dieren- en motorsportfotografie van Nick Huijgen, uit de omgeving van Amersfoort.',
+			'Fotografie van Nick Huijgen, uit de omgeving van Amersfoort: dieren, motorsport en fursuits.',
 		// "op onderwerp", not "op tag": the tags on this site are subjects
 		// (dieren, portret), and this string is only ever read aloud — it's
 		// the filter nav's accessible name, never visible text.

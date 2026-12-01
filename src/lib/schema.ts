@@ -44,7 +44,8 @@ function licenseUrl(lang: Locale) {
 // live here, next to their one caller.
 //
 // knowsAbout names the subjects the library ACTUALLY carries, in
-// proportion order (today: animals 66/77, motorsport 10/77). It is not a
+// proportion order (today: animals 70/87, motorsport 10/87, fursuit
+// 6/87). It is not a
 // statement of intent — `Next up: Portraits` in about.yaml's facts is
 // where a plan belongs. It previously read "Wildlife photography"/
 // "Portrait photography" and was wrong twice over: `wildlife` is the old
@@ -55,18 +56,18 @@ function licenseUrl(lang: Locale) {
 // photos.yaml, and a wrong value costs no build error, just a false claim
 // in the structured data on every page. **When photos of a new subject go
 // up (or an existing subject's share changes materially), revisit this
-// pair, and re-read about.yaml's homeIntro and body at the same time —
+// list, and re-read about.yaml's homeIntro and body at the same time —
 // they make the same claims in prose.** See the `knowsAbout` row in
 // CLAUDE.md's Invariants table, and step 12b of the add-photos skill,
 // which is the workflow that actually adds photos.
-const PERSON_LABELS: Record<Locale, { jobTitle: string; knowsAbout: [string, string] }> = {
+const PERSON_LABELS: Record<Locale, { jobTitle: string; knowsAbout: [string, string, string] }> = {
 	en: {
 		jobTitle: 'Photographer',
-		knowsAbout: ['Animal photography', 'Motorsport photography'],
+		knowsAbout: ['Animal photography', 'Motorsport photography', 'Fursuit photography'],
 	},
 	nl: {
 		jobTitle: 'Fotograaf',
-		knowsAbout: ['Dierenfotografie', 'Motorsportfotografie'],
+		knowsAbout: ['Dierenfotografie', 'Motorsportfotografie', 'Fursuitfotografie'],
 	},
 };
 
