@@ -60,12 +60,22 @@ for (const photo of photos) {
 	}
 }
 
-const tags = [...new Set(photos.flatMap((photo) => photo.data.tags))].sort();
+// A tag with only a handful of photos behind it isn't worth a filter
+// button — it's visual noise in the nav for a near-empty result. Such a
+// tag keeps its /tag/<tag>/ page (the details page's tag links still
+// point there); it just isn't offered as a filter, except on its own
+// tag page, where the nav has to show which filter is active.
+const MIN_FILTER_TAG_PHOTOS = 5;
+const showFilter = (tag: string) =>
+	tag === activeTag ||
+	photos.filter((photo) => photoMatchesTag(photo, tag)).length >= MIN_FILTER_TAG_PHOTOS;
+
+const tags = [...new Set(photos.flatMap((photo) => photo.data.tags))].sort().filter(showFilter);
 // Pinned right after "All", ahead of the alphabetical tags, rather than
 // sorted in among them — "featured" isn't a real tag (see photoMatchesTag),
 // and its whole point is to be the quick, always-in-the-same-place way to
 // see the highlight reel, not something you hunt for next to "animals".
-const hasFeatured = photos.some((photo) => photo.data.feature);
+const hasFeatured = showFilter('featured');
 
 const items = photos.map((photo) => {
 	// `.clone` (not `photo.data.src.width` directly): astro:content wraps
