@@ -85,7 +85,10 @@ const structuredData = await aboutPageSchema(lang);
 				</div>
 			</div>
 			<p class="contact">
-				{UI[lang].contactBefore}<a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>{UI[lang].contactAfter}
+				{UI[lang].contactBefore}<a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a
+				>{UI[lang].contactMiddle}<a href={INSTAGRAM_URL} target="_blank" rel="me noopener"
+					>Instagram<span class="visually-hidden">{UI[lang].opensInNewTab}</span></a
+				>{UI[lang].contactAfter}
 			</p>
 			{
 				about.projects.length > 0 && (
