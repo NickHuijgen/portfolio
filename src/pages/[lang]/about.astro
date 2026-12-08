@@ -327,8 +327,20 @@ const structuredData = await aboutPageSchema(lang);
 		}
 	}
 
-	.contact {
-		margin-top: 24px;
+	/* Beats the generic `.content-col p` rule above on specificity, which
+	   would otherwise zero this margin-top. Smaller below 600px: there the
+	   full-width button pushes the social links onto their own row, and
+	   their 44px min-height tap targets already leave ~12px of empty space
+	   under the link text — so 12px here reads as the same ~24px gap that
+	   24px does on wider screens, where the button sets the row height. */
+	.content-col .contact {
+		margin-top: 12px;
+	}
+
+	@media (min-width: 600px) {
+		.content-col .contact {
+			margin-top: 24px;
+		}
 	}
 
 	.contact a {
