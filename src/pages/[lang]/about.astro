@@ -3,7 +3,7 @@ import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { getAbout } from '../../lib/about.ts';
 import { aboutPageSchema } from '../../lib/schema.ts';
-import { INSTAGRAM_URL, LINKEDIN_URL } from '../../lib/site.ts';
+import { GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL } from '../../lib/site.ts';
 import { OG_IMAGE_OPTIONS } from '../../lib/og-image.ts';
 import { LOCALES, isLocale, localizedPath, UI, type Locale } from '../../lib/i18n.ts';
 
@@ -77,6 +77,9 @@ const structuredData = await aboutPageSchema(lang);
 					</a>
 					<a href={INSTAGRAM_URL} class="social-link" target="_blank" rel="me noopener">
 						Instagram<span class="visually-hidden">{UI[lang].opensInNewTab}</span>
+					</a>
+					<a href={GITHUB_URL} class="social-link" target="_blank" rel="me noopener">
+						GitHub<span class="visually-hidden">{UI[lang].opensInNewTab}</span>
 					</a>
 				</div>
 			</div>
@@ -239,7 +242,7 @@ const structuredData = await aboutPageSchema(lang);
 	}
 
 	/* After the CTA row, not before it: sitting between the facts and the
-	   "View photos"/LinkedIn/Instagram row made those read as actions for
+	   "View photos"/LinkedIn/Instagram/GitHub row made those read as actions for
 	   the project rather than for the page. */
 	.projects {
 		margin-top: 40px;

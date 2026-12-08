@@ -14,7 +14,7 @@
 import { getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getAbout } from './about.ts';
-import { INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from './site.ts';
+import { GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from './site.ts';
 import { localizedPhoto, photoDetailsUrl } from './photos.ts';
 import { localizedPath, tagLabel, t, type Locale } from './i18n.ts';
 
@@ -123,7 +123,7 @@ export async function personSchema(lang: Locale) {
 		address: { '@type': 'PostalAddress', addressLocality: 'Amersfoort', addressCountry: 'NL' },
 		knowsAbout: labels.knowsAbout,
 		knowsLanguage: ['nl', 'en'],
-		sameAs: [LINKEDIN_URL, INSTAGRAM_URL],
+		sameAs: [LINKEDIN_URL, INSTAGRAM_URL, GITHUB_URL],
 		// No makesOffer and no contactPoint. There used to be a
 		// makesOffer/Offer of portrait photography here, alongside an
 		// on-page invitation to book a session (about.yaml's body) and a
@@ -348,7 +348,7 @@ export async function aboutPageSchema(lang: Locale) {
 			},
 			// The about page's "Things I've built" list. Deliberately not in
 			// the Person's `sameAs` — that's for profiles *of* Nick (LinkedIn,
-			// Instagram), not things he made — and no `@id`, since the
+			// Instagram, GitHub), not things he made — and no `@id`, since the
 			// project's canonical identity is whatever its own site declares.
 			...projects.map((project) => ({
 				'@type': 'WebSite',

@@ -5,3 +5,4 @@ export const SITE_URL = 'https://nickhuijgen.nl';
 export const SITE_NAME = 'Nick Huijgen';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/nickhuijgen/';
 export const INSTAGRAM_URL = 'https://www.instagram.com/nickhuijgen/';
+export const GITHUB_URL = 'https://github.com/NickHuijgen';
