@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import PhotoGallery from './PhotoGallery.astro';
 import { getAbout } from '../lib/about.ts';
-import { GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME } from '../lib/site.ts';
+import { CONTACT_EMAIL, GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME } from '../lib/site.ts';
 import { tagCopy } from '../lib/tag-copy.ts';
 import { localizedPath, UI, type Locale } from '../lib/i18n.ts';
 
@@ -100,6 +100,7 @@ const { heading: tagHeading, lead: tagLead } = activeTag
 				<a href={GITHUB_URL} class="social-link" target="_blank" rel="me noopener">
 					GitHub<span class="visually-hidden">{strings.opensInNewTab}</span>
 				</a>
+				<a href={`mailto:${CONTACT_EMAIL}`} class="social-link">{strings.email}</a>
 			</div>
 		</div>
 	</section>

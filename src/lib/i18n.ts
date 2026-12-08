@@ -133,7 +133,14 @@ export interface UIStrings {
 	licenseTitle: string;
 	licenseDescription: string;
 	licenseTerms: string;
+	/** Link text for the mailto in the homepage/about link rows. */
+	email: string;
+	/** About page's contact line: {contactBefore}<address>{contactAfter}. */
+	contactBefore: string;
+	contactAfter: string;
+	/** {licenseContactBefore}<address>{licenseContactMiddle}Instagram{licenseContactAfter} */
 	licenseContactBefore: string;
+	licenseContactMiddle: string;
 	licenseContactAfter: string;
 	/**
 	 * The bare `/` is a redirect, not a page — this is the only text on it,
@@ -181,7 +188,11 @@ export const UI: Record<Locale, UIStrings> = {
 		licenseDescription: 'Licensing terms for photos on this site.',
 		licenseTerms:
 			'All photos on this site are © Nick Huijgen. All rights reserved — none of them are available under a Creative Commons or other open license.',
-		licenseContactBefore: 'Interested in using one? Send a message on ',
+		email: 'Email',
+		contactBefore: 'Want to use one of my photos, or just get in touch? Email me at ',
+		contactAfter: '.',
+		licenseContactBefore: 'Interested in using one? Email ',
+		licenseContactMiddle: ' or send a message on ',
 		licenseContactAfter: '.',
 		continueToSite: 'Continue to the site',
 	},
@@ -225,7 +236,11 @@ export const UI: Record<Locale, UIStrings> = {
 		licenseDescription: "Licentievoorwaarden voor de foto's op deze site.",
 		licenseTerms:
 			"Alle foto's op deze site zijn © Nick Huijgen. Alle rechten voorbehouden — geen van de foto's is beschikbaar onder een Creative Commons- of andere open licentie.",
-		licenseContactBefore: 'Wil je er een gebruiken? Stuur een bericht op ',
+		email: 'E-mail',
+		contactBefore: 'Wil je een van mijn foto\'s gebruiken, of gewoon contact opnemen? Mail me op ',
+		contactAfter: '.',
+		licenseContactBefore: 'Wil je er een gebruiken? Mail naar ',
+		licenseContactMiddle: ' of stuur een bericht op ',
 		licenseContactAfter: '.',
 		continueToSite: 'Ga verder naar de site',
 	},

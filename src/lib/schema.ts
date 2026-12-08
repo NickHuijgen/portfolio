@@ -14,7 +14,7 @@
 import { getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getAbout } from './about.ts';
-import { GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from './site.ts';
+import { CONTACT_EMAIL, GITHUB_URL, INSTAGRAM_URL, LINKEDIN_URL, SITE_NAME, SITE_URL } from './site.ts';
 import { localizedPhoto, photoDetailsUrl } from './photos.ts';
 import { localizedPath, tagLabel, t, type Locale } from './i18n.ts';
 
@@ -124,6 +124,7 @@ export async function personSchema(lang: Locale) {
 		knowsAbout: labels.knowsAbout,
 		knowsLanguage: ['nl', 'en'],
 		sameAs: [LINKEDIN_URL, INSTAGRAM_URL, GITHUB_URL],
+		email: CONTACT_EMAIL,
 		// No makesOffer and no contactPoint. There used to be a
 		// makesOffer/Offer of portrait photography here, alongside an
 		// on-page invitation to book a session (about.yaml's body) and a
@@ -136,10 +137,11 @@ export async function personSchema(lang: Locale) {
 		// contactType values (customer service, technical support, billing
 		// support, sales, reservations, etc.) are all organizational-desk
 		// vocabulary that doesn't honestly describe "photographer reachable
-		// by Instagram DM" — picking the least-wrong one (customer service
+		// by email" — picking the least-wrong one (customer service
 		// was the leading candidate) would still be a mismatch, not a fix.
-		// The Instagram link in `sameAs` (and on-page, on /license/) already
-		// says how to reach him without overclaiming a formal contact desk.
+		// The plain `email` above (and on-page, on /about/ and /license/)
+		// already says how to reach him without overclaiming a formal
+		// contact desk.
 	};
 }
 
