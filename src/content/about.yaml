@@ -56,6 +56,21 @@
           eigen Cloudflare Durable Object, dat via een WebSocket met de
           telefoons praat. Op één telefoon is er helemaal geen server nodig en
           werkt het spel ook zonder internet.
+    - name: Stache
+      url: https://github.com/NickHuijgen/stache
+      language: en
+      description: A small native Mac app that slides down from the top of the
+        screen, with your clipboard history on one side and markdown notes on
+        the other. Swift, no dependencies, and no network access at all, so
+        everything stays on your Mac. Open source, with a command-line tool
+        Claude Code can use to copy text and add to notes.
+      nl:
+        description: Een kleine, native Mac-app die vanaf de bovenkant van het
+          scherm naar beneden schuift, met je klembordgeschiedenis aan de ene
+          kant en markdown-notities aan de andere. Swift, geen afhankelijkheden
+          en helemaal geen internettoegang, dus alles blijft op je Mac. Open
+          source, met een opdrachtregeltool waarmee Claude Code tekst kan
+          kopiëren en notities kan aanvullen.
   nl:
     portraitAlt: Nick Huijgen lacht op een graspad over de heide, met dennen op de
       achtergrond
